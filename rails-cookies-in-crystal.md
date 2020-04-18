@@ -63,4 +63,4 @@ decrypted_data.to_s
 
 ```
 
-Then hopefully you've configured rails to use the JSON
+Then hopefully you've configured rails to use the [JSON cookie serializer](https://guides.rubyonrails.org/upgrading_ruby_on_rails.html#cookies-serializer)
