@@ -1,4 +1,4 @@
-Structure of the cookie
+Structure of the rails cookie
 
 ```
 +--------------------------- URI Encode --------------------------+
@@ -10,7 +10,7 @@ Structure of the cookie
 +-----------------------------------------------------------------+
 ```
 
-Verifying and decrypting the cookie
+Verifying and decrypting the cookie in crystal lang
 
 ```crystal
 require "openssl"
